@@ -5,3 +5,7 @@
 
 使えそうなもの
 https://manablog.org/google-books-apis/
+
+とりあえずの　TODO
+* [ ] 要件定義
+* [ ] システム設計
